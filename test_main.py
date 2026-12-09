@@ -29,6 +29,7 @@ class TestEntryGate(unittest.TestCase):
         self.assertNotIn("\n", text)
         self.assertNotIn("\r", text)
         self.assertTrue(text.strip())
+        self.assertEqual(text, text.strip())
 
     def test_star_pattern(self):
         text = self.run_prog()
